@@ -136,13 +136,13 @@ html {
 }
 
 .links ul li.youtube svg {
-    color: #ff0000;
-    fill: #ff0000;
+    color: black;
+    fill: black;
 }
 
 .links ul li.instagram svg {
-    color: #f00075;
-    fill: #f00075;
+    color: black;
+    fill: black;
 }
 
 .links ul li.twitter svg {
@@ -151,18 +151,18 @@ html {
 }
 
 .links ul li.github svg {
-    color: #0FBF3E;
-    fill: #0FBF3E;
+    color: black;
+    fill: black;
 }
 
 .links ul li.tiktok svg {
-    color: #FE2C55;
-    fill: #FE2C55;
+    color: black;
+    fill: black;
 }
 
 .links ul li.patreon svg {
-    color: #f96854;
-    fill: #f96854;
+    color: black;
+    fill: black;
 }
 
 .links ul li a:hover {
