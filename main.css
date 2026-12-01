@@ -187,6 +187,30 @@ html {
     fill: whitesmoke;
 }
 
+.links.grid ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.links.grid ul li a {
+    position: relative;
+    aspect-ratio: 1;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.links.grid ul li a svg, .links.grid ul li a img {
+    margin: 0;
+}
+
+.links.grid ul li a span {
+    display: none;
+}
+
 @media screen and (max-width: 500px) {
     .links ul li a img {
         width: 128px;
